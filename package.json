@@ -1,0 +1,19 @@
+{
+  "name": "alucalc-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "body-parser": "1.20.2",
+    "cors": "2.8.5",
+    "pg": "8.10.0",
+    "jsonwebtoken": "9.0.0",
+    "bcrypt": "5.1.0",
+    "stripe": "11.0.0",
+    "pdfkit": "0.13.0",
+    "dotenv": "16.0.3"
+  }
+}
